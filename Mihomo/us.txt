@@ -7,6 +7,11 @@ DOMAIN-SUFFIX,jdbstatic.com
 DOMAIN-SUFFIX,cloudflarestorage.com
 DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,d-comics.com
+# UHDNow
+DOMAIN,v1.uhdnow.com
+DOMAIN,v1.uhdgo.com
+DOMAIN,v1-vod1.uhdnow.com
+DOMAIN,v1-vod2.uhdnow.com
 # 用户上传/长尾媒体
 DOMAIN-SUFFIX,discordapp.com
 DOMAIN-SUFFIX,discordapp.net
